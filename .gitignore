@@ -1,0 +1,18 @@
+# CMake and compiler output
+build/
+cmake-build-*/
+*.exe
+*.out
+*.obj
+*.o
+*.a
+*.pdb
+
+# Generated compressor output (keep the directory itself)
+output/*
+!output/.gitkeep
+huffman_test_output/
+
+# Editor and test artifacts
+.vs/
+Testing/
