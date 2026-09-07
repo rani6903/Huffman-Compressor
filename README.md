@@ -15,4 +15,5 @@
   - Decoding: O(n)
 
 n = total characters in the input file
+
 k = number of unique characters
